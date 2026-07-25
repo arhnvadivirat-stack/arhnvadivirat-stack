@@ -1,16 +1,37 @@
-## Hi there 👋
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Great+Vibes&weight=400&size=50&pause=1000&color=00BFFF&center=true&vCenter=true&width=950&height=100&lines=Aditya+Kumar+Singh;C%++Developer;Problem+Solver" alt="Typing SVG" />
+</h1>
 
-<!--
-**arhnvadivirat-stack/arhnvadivirat-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>C++ Developer • Problem Solver • Computer Science Enthusiast</b>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 About Me
+- 🚀 Final Year Engineering Student focused on **Data Structures, Algorithms, and C++ programming**.
+- 🛠️ Passionate about writing clean, efficient code and building robust software solutions.
+- 💼 Connect with me on [LinkedIn](https://www.linkedin.com/in/aditya-kumar-singh-472977424)
+- 📫 Reach me at: [arhnvadirat@gmail.com](mailto:arhnvadirat@gmail.com)
+
+---
+
+### 🛠️ Languages & Core Skills
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-%234479A1.svg?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data%20Structures-%23FF6F00.svg?style=for-the-badge&logo=codeforces&logoColor=white" />
+  <img src="https://img.shields.io/badge/Algorithms-%234CAF50.svg?style=for-the-badge&logo=leetcode&logoColor=white" />
+  <img src="https://img.shields.io/badge/OOPs-%23007396.svg?style=for-the-badge&logo=minutemailer&logoColor=white" />
+</p>
+
+### 🧰 Tools & Version Control
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+</p>
