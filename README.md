@@ -12,7 +12,7 @@
 - 🚀 Final Year Engineering Student focused on **Data Structures, Algorithms, and C++ programming**.
 - 🛠️ Passionate about writing clean, efficient code and building robust software solutions.
 - 💼 Connect with me on [LinkedIn](https://www.linkedin.com/in/aditya-kumar-singh-472977424)
-- 📫 Reach me at: [arhnvadirat@gmail.com](mailto:arhnvadirat@gmail.com)
+- 📫 Reach me at: [arhnvadivirat@gmail.com](mailto:arhnvadirat@gmail.com)
 
 ---
 
